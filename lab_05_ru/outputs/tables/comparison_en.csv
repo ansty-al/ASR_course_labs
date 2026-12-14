@@ -1,0 +1,4 @@
+model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
+whisper,large-v3-turbo,default,"{""beam_size"": 5, ""language"": ""en""}",0.0517,0.0222,6387.90,472.49,0.0740,cuda,float16,завершён
+nemotron,nvidia/nemotron-3.5-asr-streaming-0.6b,default,"{""mode"": ""offline"", ""target_lang"": ""en-US""}",0.1132,0.0631,6387.90,355.27,0.0556,cuda,float16,завершён
+gigaam,ai-sage/GigaAM-v4,rnnt,"{""language"": ""en"", ""revision"": ""rnnt""}",0.0840,0.0481,6387.90,251.32,0.0393,cuda,float16,завершён

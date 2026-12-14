@@ -1,0 +1,177 @@
+[
+    {
+        "rank": 1,
+        "dataset_index": 325,
+        "item_id": "1811",
+        "language": "en",
+        "selected_by_model": "nemotron",
+        "audio_seconds": 12.0,
+        "reference": "the 802.11n standard operates on both the 2.4ghz and 5.0ghz frequencies",
+        "models": {
+            "whisper": {
+                "hypothesis": "The 802.11n standard operates on both the 2.4GHz and 5.0GHz frequencies.",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "nemotron": {
+                "hypothesis": "The eight oh two point eleven N standard operates on both the two point four GHC and five point zero GHC frequencies. ",
+                "wer": 1.2727272727272727,
+                "cer": 0.8275862068965517,
+                "substitutions": 3,
+                "deletions": 0,
+                "insertions": 11
+            },
+            "gigaam": {
+                "hypothesis": "the eight oven n standard operates on both the two point four ghc and five zero ghc frequencies",
+                "wer": 0.9090909090909091,
+                "cer": 0.5344827586206896,
+                "substitutions": 3,
+                "deletions": 0,
+                "insertions": 7
+            }
+        }
+    },
+    {
+        "rank": 2,
+        "dataset_index": 193,
+        "item_id": "1850",
+        "language": "en",
+        "selected_by_model": "nemotron",
+        "audio_seconds": 17.98,
+        "reference": "this will allow it to be backwards compatible with 802.11a 802.11b and 802.11g provided that the base station has dual radios",
+        "models": {
+            "whisper": {
+                "hypothesis": "This will allow it to be backwards compatible with 802.11A, 802.11B, and 802.11G, provided that the base station has dual radios.",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "nemotron": {
+                "hypothesis": "This will allow it to be backwards compatible with eight zero two point one one a eight zero two point one one b and eight zero two point one one g provided that the base station has dual radios. ",
+                "wer": 1.0,
+                "cer": 0.6764705882352942,
+                "substitutions": 3,
+                "deletions": 0,
+                "insertions": 18
+            },
+            "gigaam": {
+                "hypothesis": "this will allow it to be backwards compatible with eight zero two point one one award one b and eight zero two point one g provided that the base station has dual radios",
+                "wer": 0.7142857142857143,
+                "cer": 0.49019607843137253,
+                "substitutions": 3,
+                "deletions": 0,
+                "insertions": 12
+            }
+        }
+    },
+    {
+        "rank": 3,
+        "dataset_index": 167,
+        "item_id": "1805",
+        "language": "en",
+        "selected_by_model": "nemotron",
+        "audio_seconds": 5.64,
+        "reference": "scotturb bus 403 travels regularly to sintra stopping at cabo da roca",
+        "models": {
+            "whisper": {
+                "hypothesis": "Scottport bus 403 travels regularly to Centra, stopping at Cabo de Roca.",
+                "wer": 0.25,
+                "cer": 0.10344827586206896,
+                "substitutions": 3,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "nemotron": {
+                "hypothesis": "Scoport Passport Three Travers regularly to Sinter, stopping at Kabu The Roka. ",
+                "wer": 0.6666666666666666,
+                "cer": 0.43103448275862066,
+                "substitutions": 8,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "gigaam": {
+                "hypothesis": "scotboard bus borrowed three travers regularly to centra stopping at cabo de roca",
+                "wer": 0.5,
+                "cer": 0.3620689655172414,
+                "substitutions": 5,
+                "deletions": 0,
+                "insertions": 1
+            }
+        }
+    },
+    {
+        "rank": 4,
+        "dataset_index": 174,
+        "item_id": "1791",
+        "language": "en",
+        "selected_by_model": "nemotron",
+        "audio_seconds": 4.5,
+        "reference": "do not deface the site by marking or scratching graffiti into structures",
+        "models": {
+            "whisper": {
+                "hypothesis": "Do not deface the site by marking or scratching graffiti into structures.",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "nemotron": {
+                "hypothesis": "You know, they faces a sight by marking or scratching, graffiting into structures. ",
+                "wer": 0.5833333333333334,
+                "cer": 0.22950819672131148,
+                "substitutions": 6,
+                "deletions": 0,
+                "insertions": 1
+            },
+            "gigaam": {
+                "hypothesis": "do not deface the site by marking or scratching graffiti into structures",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            }
+        }
+    },
+    {
+        "rank": 5,
+        "dataset_index": 4,
+        "item_id": "1972",
+        "language": "en",
+        "selected_by_model": "nemotron",
+        "audio_seconds": 4.32,
+        "reference": "many people don't think about them as dinosaurs because they have feathers and can fly",
+        "models": {
+            "whisper": {
+                "hypothesis": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            },
+            "nemotron": {
+                "hypothesis": "Maybe so in capacity measinosaurs because they have feathers and can fly. ",
+                "wer": 0.5333333333333333,
+                "cer": 0.2916666666666667,
+                "substitutions": 5,
+                "deletions": 3,
+                "insertions": 0
+            },
+            "gigaam": {
+                "hypothesis": "many people don't think about them as dinosaurs because they have feathers and can fly",
+                "wer": 0.0,
+                "cer": 0.0,
+                "substitutions": 0,
+                "deletions": 0,
+                "insertions": 0
+            }
+        }
+    }
+]
